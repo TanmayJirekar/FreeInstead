@@ -42,7 +42,7 @@ export default async function ToolPage({ params }: ToolProps) {
     <main className="min-h-screen">
       <header className="border-b border-[var(--border)] bg-[var(--surface)]">
         <div className="mx-auto max-w-5xl px-5 py-4">
-          <Link href="/" className="font-bold">Free4ALL</Link>
+          <Link href="/" className="font-bold">freeInstead</Link>
         </div>
       </header>
       <section className="mx-auto max-w-5xl px-5 py-10">

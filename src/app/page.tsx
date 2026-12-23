@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, Bookmark, ExternalLink, Monitor, Search, Smartphone } from "lucide-react";
+import { AdSlot } from "@/components/ad-slot";
 import { categories, popularSwaps, allRows, slugify } from "@/data/swaps";
 
 export default function Home() {
@@ -8,12 +9,16 @@ export default function Home() {
       <header className="border-b border-[var(--border)] bg-[var(--surface)]">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
           <Link href="/" className="flex items-center gap-2 text-xl font-bold">
-            <span className="grid size-8 place-items-center rounded-lg bg-[var(--primary)] text-sm text-white">F4</span>
-            <span>Free4ALL</span>
+            <span className="grid size-8 place-items-center rounded-lg bg-[var(--primary)] text-sm text-white">fI</span>
+            <span>freeInstead</span>
           </Link>
-          <nav className="hidden items-center gap-6 text-sm font-semibold sm:flex">
-            <Link href="/explore" className="hover:text-[var(--primary)]">Explore</Link>
-            <Link href="/about" className="hover:text-[var(--primary)]">About</Link>
+          <nav className="flex items-center gap-3 text-sm font-semibold sm:gap-6">
+            <div className="hidden items-center gap-6 sm:flex">
+              <Link href="/explore" className="hover:text-[var(--primary)]">Explore</Link>
+              <Link href="/about" className="hover:text-[var(--primary)]">About</Link>
+              <Link href="/contact" className="hover:text-[var(--primary)]">Contact</Link>
+            </div>
+            <AdSlot placement="navbar" />
           </nav>
         </div>
       </header>
@@ -135,9 +140,10 @@ export default function Home() {
       <footer className="border-t border-[var(--border)] bg-[var(--surface)]">
         <div className="mx-auto max-w-6xl px-5 py-8 text-sm text-[#64728e]">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-            <p className="font-bold text-[var(--foreground)]">Free4ALL</p>
+            <p className="font-bold text-[var(--foreground)]">freeInstead</p>
             <div className="flex gap-5">
               <Link href="/about" className="hover:text-[var(--primary)]">About</Link>
+              <Link href="/contact" className="hover:text-[var(--primary)]">Contact / Advertise</Link>
               <Link href="/privacy" className="hover:text-[var(--primary)]">Privacy</Link>
             </div>
           </div>

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Bricolage_Grotesque, Inter } from "next/font/google";
+import { AdFrame } from "@/components/ad-frame";
 import "./globals.css";
 
 const inter = Inter({
@@ -15,8 +16,8 @@ const bricolage = Bricolage_Grotesque({
 export const metadata: Metadata = {
   metadataBase: new URL("https://free4all.vercel.app"),
   title: {
-    default: "Free4ALL - Find free alternatives",
-    template: "%s | Free4ALL",
+    default: "freeInstead - Find free alternatives",
+    template: "%s | freeInstead",
   },
   description:
     "Find simple, useful free alternatives to paid tools.",
@@ -28,7 +29,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${inter.variable} ${bricolage.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <AdFrame>{children}</AdFrame>
+      </body>
     </html>
   );
 }

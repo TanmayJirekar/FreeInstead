@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ExternalLink, Search } from "lucide-react";
+import { AdSlot } from "@/components/ad-slot";
 import { allRows, officialUrls, slugify } from "@/data/swaps";
 
 type ExploreProps = {
@@ -28,10 +29,14 @@ export default async function ExplorePage({ searchParams }: ExploreProps) {
       <header className="border-b border-[var(--border)] bg-[var(--surface)]">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
           <Link href="/" className="flex items-center gap-2 text-xl font-bold">
-            <span className="grid size-8 place-items-center rounded-lg bg-[var(--primary)] text-sm text-white">F4</span>
-            Free4ALL
+            <span className="grid size-8 place-items-center rounded-lg bg-[var(--primary)] text-sm text-white">fI</span>
+            freeInstead
           </Link>
-          <Link href="/" className="text-sm font-bold text-[var(--primary)]">Home</Link>
+          <div className="flex items-center gap-3">
+            <Link href="/contact" className="hidden text-sm font-bold text-[var(--primary)] sm:block">Contact</Link>
+            <Link href="/" className="text-sm font-bold text-[var(--primary)]">Home</Link>
+            <AdSlot placement="navbar" />
+          </div>
         </div>
       </header>
 
