@@ -32,9 +32,9 @@ export default async function ExplorePage({ searchParams }: ExploreProps) {
             <span className="grid size-8 place-items-center rounded-lg bg-[var(--primary)] text-sm text-white">fI</span>
             freeInstead
           </Link>
+          <AdSlot placement="navbar" />
           <div className="flex items-center gap-3">
             <Link href="/contact" className="hidden text-sm font-bold text-[var(--primary)] sm:block">Contact</Link>
-            <AdSlot placement="navbar" />
             <Link href="/" className="text-sm font-bold text-[var(--primary)]">Home</Link>
           </div>
         </div>

@@ -12,9 +12,9 @@ export default function Home() {
             <span className="grid size-8 place-items-center rounded-lg bg-[var(--primary)] text-sm text-white">fI</span>
             <span>freeInstead</span>
           </Link>
+          <AdSlot placement="navbar" />
           <nav className="flex items-center gap-3 text-sm font-semibold sm:gap-6">
             <Link href="/explore" className="hidden hover:text-[var(--primary)] sm:block">Explore</Link>
-            <AdSlot placement="navbar" />
             <div className="hidden items-center gap-6 sm:flex">
               <Link href="/about" className="hover:text-[var(--primary)]">About</Link>
               <Link href="/contact" className="hover:text-[var(--primary)]">Contact</Link>
