@@ -13,12 +13,12 @@ export default function Home() {
             <span>freeInstead</span>
           </Link>
           <nav className="flex items-center gap-3 text-sm font-semibold sm:gap-6">
+            <Link href="/explore" className="hidden hover:text-[var(--primary)] sm:block">Explore</Link>
+            <AdSlot placement="navbar" />
             <div className="hidden items-center gap-6 sm:flex">
-              <Link href="/explore" className="hover:text-[var(--primary)]">Explore</Link>
               <Link href="/about" className="hover:text-[var(--primary)]">About</Link>
               <Link href="/contact" className="hover:text-[var(--primary)]">Contact</Link>
             </div>
-            <AdSlot placement="navbar" />
           </nav>
         </div>
       </header>
