@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Bricolage_Grotesque, Inter } from "next/font/google";
 import { AdFrame } from "@/components/ad-frame";
+import { siteUrl } from "@/data/site";
 import "./globals.css";
 
 const inter = Inter({
@@ -14,7 +15,7 @@ const bricolage = Bricolage_Grotesque({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://free4all.vercel.app"),
+  metadataBase: new URL(siteUrl),
   title: {
     default: "freeInstead - Find free alternatives",
     template: "%s | freeInstead",
